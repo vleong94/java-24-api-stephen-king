@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="600.0" prefWidth="800.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.controller.MainLayoutController">
+
+    <left>
+        <VBox prefWidth="200.0" spacing="15.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+            <children>
+                <Label text="Stephen King" styleClass="title-label">
+                    <VBox.margin>
+                        <Insets bottom="20.0" />
+                    </VBox.margin>
+                </Label>
+
+                <Button focusTraversable="false" maxWidth="Infinity" mnemonicParsing="false" onAction="#navigateToHome" styleClass="sidebar-button" text="Home" />
+                <Button focusTraversable="false" maxWidth="Infinity" mnemonicParsing="false" onAction="#navigateToCatalog" styleClass="sidebar-button" text="All Books" />
+                <Button focusTraversable="false" maxWidth="Infinity" mnemonicParsing="false" onAction="#navigateToFavorites" styleClass="sidebar-button" text="My Favorites" />
+                <Button focusTraversable="false" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleExit" styleClass="sidebar-button" text="Exit" />
+            </children>
+            <padding>
+                <Insets bottom="20.0" left="15.0" right="15.0" top="20.0" />
+            </padding>
+        </VBox>
+    </left>
+
+    <center>
+    </center>
+
+</BorderPane>

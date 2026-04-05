@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" spacing="20.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.controller.HomeController">
+    <children>
+        <Label text="Welcome to Stephen King's Library" styleClass="title-label" />
+        <Button focusTraversable="false" onAction="#navigateToCatalog" styleClass="action-button" text="All Books" prefWidth="200" prefHeight="40"/>
+        <Button focusTraversable="false" onAction="#navigateToFavorites" styleClass="action-button" text="My Favorites" prefWidth="200" prefHeight="40"/>
+        <Button focusTraversable="false" onAction="#handleExit" styleClass="action-button" text="Exit" prefWidth="200" prefHeight="40"/>
+        <Label fx:id="statusLabel" text="Status: Ready."/>
+    </children>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+</VBox>

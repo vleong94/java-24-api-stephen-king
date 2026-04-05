@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="600.0" prefWidth="600.0" spacing="20.0" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="app.controller.BookDetailController">
+    <children>
+        <Button mnemonicParsing="false" onAction="#handleBack" styleClass="action-button" text="&lt; Back to All Books" />
+
+        <Label fx:id="lblMainTitle" text="Loading book details..." styleClass="title-label" />
+
+        <GridPane hgap="15.0" vgap="15.0">
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" hgrow="SOMETIMES" maxWidth="150.0" minWidth="10.0" prefWidth="100.0" />
+                <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" minWidth="10.0" prefWidth="400.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+            </rowConstraints>
+            <children>
+                <Label text="Publication Year:" styleClass="label-bold" />
+                <Label fx:id="lblYear" text="..." GridPane.columnIndex="1" />
+
+                <Label text="Publisher:" styleClass="label-bold" GridPane.rowIndex="1" />
+                <Label fx:id="lblPublisher" text="..." GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="ISBN:" styleClass="label-bold" GridPane.rowIndex="2" />
+                <Label fx:id="lblIsbn" text="..." GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Pages:" styleClass="label-bold" GridPane.rowIndex="3" />
+                <Label fx:id="lblPages" text="..." GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            </children>
+        </GridPane>
+    </children>
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+</VBox>
